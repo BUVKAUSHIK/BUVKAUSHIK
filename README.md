@@ -97,8 +97,8 @@ The through-line is simple: I like taking ambiguous problems, making them concre
 
 ### Recent Activity :zap:
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/geo-smart/geo-smart.github.io/pull/6) in [geo-smart/geo-smart.github.io](https://github.com/geo-smart/geo-smart.github.io)
-2. 💪 Opened PR [#6](https://github.com/geo-smart/geo-smart.github.io/pull/6) in [geo-smart/geo-smart.github.io](https://github.com/geo-smart/geo-smart.github.io)
+1. 🎉 Merged PR [#3](https://github.com/BUVKAUSHIK/BUVKAUSHIK/pull/3) in [BUVKAUSHIK/BUVKAUSHIK](https://github.com/BUVKAUSHIK/BUVKAUSHIK)
+2. 💪 Opened PR [#3](https://github.com/BUVKAUSHIK/BUVKAUSHIK/pull/3) in [BUVKAUSHIK/BUVKAUSHIK](https://github.com/BUVKAUSHIK/BUVKAUSHIK)
 <!--END_SECTION:activity-->
 
 ---

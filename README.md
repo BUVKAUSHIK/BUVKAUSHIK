@@ -87,6 +87,9 @@ The through-line is simple: I like taking ambiguous problems, making them concre
 ---
 
 ### Writing
+
+[Read my writing on Substack](https://substack.com/@uvabolla).
+
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
 
